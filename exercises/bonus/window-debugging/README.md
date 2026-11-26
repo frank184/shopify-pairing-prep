@@ -1,4 +1,4 @@
-# Exercise 3 — diagnose a time-window defect
+# Bonus exercise: diagnose a time-window defect
 
 **Original practice.** 45-minute targeted session. This is intentionally faulty code, not a reference implementation. Choose the JavaScript or Ruby version; the behavior contract is identical.
 

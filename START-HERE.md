@@ -1,5 +1,7 @@
 # Start here — how to use your pairing preparation pack
 
+**Current next step:** complete [exercise 3: API rate limiter](exercises/03-api-rate-limiter.md), then open [Infrastructure practice](exercises/INFRA-START.md) for exercises 4–6.
+
 **First action: open the `shopify-pairing-prep` folder in your usual editor, and keep this page open beside the terminal. You don't need to read every document before starting.**
 
 ## What I created for you
@@ -63,7 +65,7 @@ At the end, we'll identify one useful next step. You don't have to complete ever
 2. **10–30 min: use the setup walkthrough below and [the exact starter commands](STARTERS.md).** If you already completed setup, move straight to the exercise.
 3. **30–60 min: do [the event-summary diagnostic](exercises/01-event-summary.md).** Use your normal AI tool, in small steps. Stop at 30 minutes even if unfinished: this is a diagnostic, not a pass/fail test.
 4. **60–75 min: break and brief review.** Record one strength, one bottleneck, one adjustment in [the practice log](PRACTICE-LOG.md).
-5. **75–120 min: target the bottleneck.** If reading/debugging was hard, do [the bugfix exercise](exercises/03-bugfix.md). If implementation was hard, finish and test the diagnostic. If both went smoothly, do the baseline of [the reservation exercise](exercises/02-reservations.md).
+5. **75–120 min: target the bottleneck.** If reading/debugging was hard, do [the API rate limiter](exercises/03-api-rate-limiter.md). If implementation was hard, finish and test the diagnostic. If both went smoothly, do the baseline of [the reservation exercise](exercises/02-reservations.md).
 6. **120–150 min: consolidate.** Spend 15 minutes on the relevant [study topic](STUDY-TOPICS.md), then choose your next mock from [the plan](PLAN.md). Stop there.
 
 **Resume with this message:**
@@ -77,3 +79,5 @@ At the end, we'll identify one useful next step. You don't have to complete ever
 - [Critic review and validation record](REVIEW.md)
 
 Remember the sequence: **example → small implementation → run → explain → extend**. You don't need polished narration or a perfect first design.
+
+Optional tasks live in [Bonus exercises](exercises/bonus/README.md).

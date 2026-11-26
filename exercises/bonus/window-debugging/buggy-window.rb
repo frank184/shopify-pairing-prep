@@ -1,4 +1,4 @@
-# Intentionally faulty exercise code. See 03-bugfix.md for the contract.
+# Intentionally faulty exercise code. See README.md for the contract.
 # Events use symbol keys, e.g. { id: "a", timestamp: 91 }.
 def recent_ids(events, now, window)
   result = []

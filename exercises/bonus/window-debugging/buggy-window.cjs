@@ -1,4 +1,4 @@
-// Intentionally faulty exercise code. See 03-bugfix.md for the contract.
+// Intentionally faulty exercise code. See README.md for the contract.
 function recentIds(events, now, window) {
   const result = [];
   for (const event of events) {

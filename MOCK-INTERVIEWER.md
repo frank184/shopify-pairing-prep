@@ -18,7 +18,7 @@ These are coaching materials and original exercises, not Shopify's rubric or lea
 
 **Reservations:** choose one extension, not all. Option A: `adjustStock(sku, delta)` adjusts available stock but cannot make it negative; reservations remain intact. Option B (harder): add expiry with an explicitly supplied clock; reservations expire when `expires_at <= now`, release stock only once, and repeated original request IDs return expired status. Require boundary tests. Discuss trade-offs before expanding the model.
 
-**Bugfix:** add per-service counts for the same time window, or accept valid records while returning invalid indices. Change only one contract at a time.
+**Exercise 3 — API rate limiter:** use the complete sliding-window contract in exercises/03-api-rate-limiter.md. Give the candidate 30 minutes and let them choose tests and design. Discuss per-client processing cost and inactive-client cleanup at the end; do not add a mandatory implementation extension. The old window-debugging prompt is optional archived material.
 
 For the second full mock, create an unseen small variation (for example processing jobs instead of reserving stock) with equivalent complexity. Keep baseline requirements explicit and don't reveal a complete solution. An additional basic traversal task is reasonable if collection/state skills are already fluent.
 
@@ -38,3 +38,7 @@ Score each 0 = not yet demonstrated, 1 = partial/prompted, 2 = independently dem
 | Handoff | Tests, diff, limitation summary, requested commit/push |
 
 Unfinished extensions are not an automatic practice failure. Examine where time went and whether the candidate kept a coherent executable baseline.
+
+## Infra exercises 4–6
+
+Use [the infra coach notes](exercises/INFRA-COACH.md) for precise extensions. Baseline prompts are linked from [Infra Start](exercises/INFRA-START.md). Candidate drives; hold the timebox and debrief instead of adding endless requirements.

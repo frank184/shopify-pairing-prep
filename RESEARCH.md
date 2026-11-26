@@ -32,9 +32,21 @@ The posting's tooling/platform focus makes data handling, safe repeat operations
 
 ## What remains unknown
 
-- Exact interview date/time: calendar lookup required reauthentication, so no date was retrieved.
-- Preferred live language/IDE: choose by current fluency tomorrow; Ruby isn't mandatory.
+- User confirmed rebooking for November 23, 2026 at 1 PM. Calendar timezone has not been independently checked here.
+- Chosen environment: Ruby 3.4.5, VS Code in WSL, with Codex available (confirmed during practice).
 - Exact task, starter repository, expected dependencies, interviewer extension choices and assessment thresholds.
 - Whether this application includes one or two pairing sessions. The guide says most candidates have two, not everyone.
 
 Research cannot resolve these unknowns reliably. The plan trains transferable behavior and includes shorter/longer schedules rather than pretending to predict them.
+
+## Infra practice added November 21
+
+[Three infra exercises and how to start](exercises/INFRA-START.md).
+
+The direct guide supports practical, executable collaboration. The senior candidate report supports staged requirements and simple tests; the SRE report is a reason to retain algorithm practice. The role alignment already recorded above supports tooling and operational correctness. These sources support skill selection, not exact task predictions; no new public research was performed for this addition.
+
+- Configuration reconciliation turns safe platform changes into deterministic local code; the extension limits replica changes per plan.
+- Deployment planning introduces graph reasoning through a familiar platform problem; the extension schedules bounded parallel waves.
+- Job dispatch turns capacity limits into testable selection logic; the extension changes fairness policy.
+
+This is an inference from the research and role context. No claims are made about Arjay McCandless's personal interview style or question set; that reference was treated as a preference for practical infrastructure work.
