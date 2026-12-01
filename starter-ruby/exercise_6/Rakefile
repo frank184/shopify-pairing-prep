@@ -1,0 +1,13 @@
+require "rake/testtask"
+
+Rake::TestTask.new(:test) do |t|
+  t.libs = %w(.)
+  t.pattern = '*_test.rb'
+end
+
+Rake::TestTask.new(:bench) do |t|
+  t.libs = %w(.)
+  t.pattern = '*_bench.rb'
+end
+
+task :default => [:test, :bench]
